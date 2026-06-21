@@ -1,0 +1,16 @@
+{
+  "name": "leonehub",
+  "version": "1.0.0",
+  "description": "LeoneHub - Professional Client Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["client-management", "dashboard", "crm", "leonehub"],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
